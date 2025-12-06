@@ -8,6 +8,7 @@ from utils.benchmark import benchmark
 from modulos.sequencial import sequencial
 from modulos.gpu import gpu_torch
 from modulos.paralelismo_implicito import omp_static, omp_dynamic, omp_collapse
+from modulos.thread_explicito import thread_explicito
 
 img_path = "imagens/aika.png"
 base_output_dir = Path("resultados")
@@ -20,7 +21,8 @@ METHODS = {
     "GPU PyTorch": gpu_torch,
     "OMP Static": omp_static,
     "OMP Dynamic": omp_dynamic,
-    "OMP Collapse": omp_collapse
+    "OMP Collapse": omp_collapse,
+    "Thread Explicito": thread_explicito
 }
 
 def salvar_imagem(img_array, output_path):
