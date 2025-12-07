@@ -8,10 +8,6 @@ venv/
 .vscode/
 .ipynb_checkpoints/
 *.log
-*.csv
-resultados/
-imagens/saida_*.png
-imagem_gray.png
 torch_cache/
 .nv/
 .cache/

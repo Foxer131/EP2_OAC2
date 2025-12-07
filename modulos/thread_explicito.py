@@ -12,7 +12,7 @@ def apply_kernel(img, kernel, comeco, fim, out):
             out[i, j] = acc
     return acc
 
-def thread_explicito(img, kernel, num_threads=4):
+def thread_explicito(img, kernel, num_threads=8):
     threads = []
     out = np.zeros_like(img, dtype=np.float32)
     h, w = img.shape
